@@ -1,0 +1,31 @@
+Card values:
+
+0 1 2 3 4 5 6 7 8   9    10    11   12 
+2 3 4 5 6 7 8 9 10 Jack Queen King Ace 
+
+Card colors:
+ 0     1   2     3   
+club spade heart diamond
+
+
+Card Structure:
+
+Index 0-51:
+
+0-12 23456789TJQKAc
+
+13-25 23456789TJQKAs
+
+26-38 23456789TJQKAh
+
+49-51 23456789TJQKAd
+
+card: {
+value: CardValue
+color: color
+}
+
+List of Cards:
+{
+ cards: Array<card> === length.7
+}
